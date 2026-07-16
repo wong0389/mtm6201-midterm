@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Coffee House</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="wrapper">
+            <nav class="site-nav" aria-label="Primary navigation">
+                <a href="index.html" class="logo" aria-label="My Coffee House home">
+                    <img src="my-coffee-shop-logo.svg" alt="My Coffee House logo">
+                </a>
+                <ul>
+                    <li><a href="#about" aria-current="page">About Us</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#locations">Locations</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="hero" aria-labelledby="hero-title">
+            <img
+                src="hero-background.jpg"
+                srcset="hero-background.jpg 480w, hero-background.jpg 1200w"
+                sizes="(max-width: 768px) 100vw, 50vw"
+                alt="Barista pouring coffee in a cozy cafe"
+            >
+            <div class="hero-content">
+                <p class="subtitle">Welcome to My Coffee House</p>
+                <h1 id="hero-title">Experience Coffee Like Never Before</h1>
+                <p>We craft more than beverages; we curate memories, one flavourful moment at a time. Embrace the aroma and let every visit be a chapter in your coffee story.</p>
+                <a href="#menu" class="button">Explore our menu</a>
+            </div>
+        </section>
+
+        <section class="welcome" id="menu" aria-labelledby="welcome-title">
+            <div class="wrapper">
+                <p class="subtitle">Welcome to My Coffee House</p>
+                <h2 id="welcome-title">Experience a New Way to Taste Coffee</h2>
+                <div class="gallery">
+                    <img src="latte.jpeg" alt="Fresh latte with latte art">
+                    <img src="coffee-beans.jpeg" alt="Coffee beans arranged in a warm cafe setting">
+                    <img src="pouring-coffee.jpeg" alt="Barista pouring coffee into a cup">
+                    <img src="three-cups.jpeg" alt="Three cups of coffee served together">
+                    <img src="smiling-employee.jpeg" alt="Cafe employee smiling while serving customers">
+                </div>
+            </div>
+        </section>
+
+        <section class="features" aria-labelledby="features-title">
+            <div class="wrapper">
+                <p class="subtitle">What We Offer</p>
+                <h2 id="features-title">Why Visit Us?</h2>
+                <div class="feature-grid">
+                    <article>
+                        <img src="fair-trade.svg" alt="Fair Trade Coffee icon">
+                        <h3>Fair Trade Coffee</h3>
+                        <p>We build direct relationships with the farmers and producers who help in the development of delicious, sustainable and organic coffee.</p>
+                    </article>
+                    <article>
+                        <img src="local-baked-goods.svg" alt="Local baked goods icon">
+                        <h3>Local Baked Goods</h3>
+                        <p>We use local products to bake our goods and bring in a variety of treats from local bakers with our community.</p>
+                    </article>
+                    <article>
+                        <img src="made-with-love.svg" alt="Made with love icon">
+                        <h3>Made With Love</h3>
+                        <p>We value our customers and make it our priority to serve everyone with respect and a friendly smile to start their day off right.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta" aria-labelledby="cta-title">
+            <div class="wrapper">
+                <article class="menu-card">
+                    <h2 id="cta-title">Explore What We Have To Offer You</h2>
+                    <a href="#menu" class="button">Explore our menu</a>
+                </article>
+                <article class="location-card" id="locations">
+                    <h2>Find Your Nearest Coffee Shop</h2>
+                    <a href="#about" class="button outline">View Locations</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="about" aria-labelledby="about-title">
+            <div class="wrapper about-grid">
+                <img src="about-us.jpeg" alt="Two baristas preparing coffee together behind the counter">
+                <div>
+                    <p class="subtitle">About Us</p>
+                    <h2 id="about-title">Read Our Story</h2>
+                    <p>In the heart of our community, My Coffee House emerged as a humble local coffee shop that sought to redefine the coffee experience. Founded with a passion for quality brews and a commitment to fostering genuine connections, we embarked on this journey with a vision to create a warm and inviting space for coffee enthusiasts and casual patrons alike.</p>
+                    <p>My Coffee House quickly became a cherished gathering spot, where the rich aroma of freshly ground coffee beans mingled with the laughter of friends and the tapping of keyboards from those seeking a cozy workspace.</p>
+                    <a href="#" class="button">Learn more</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" aria-labelledby="testimonials-title">
+            <div class="wrapper">
+                <p class="subtitle">Testimonials</p>
+                <h2 id="testimonials-title">What Our Customers Say About Us</h2>
+                <div class="testimonial-grid">
+                    <article>
+                        <img src="testimonial-1.jpeg" alt="Customer Jane enjoying a coffee in the cafe">
+                        <h3>Jane D., Toronto</h3>
+                        <p>"I always make a point to visit My Coffee House when in Ottawa. Delicious coffee and friendly service."</p>
+                    </article>
+                    <article>
+                        <img src="testimonial-2.jpeg" alt="Customer Scott smiling in a cozy cafe setting">
+                        <h3>Scott S., Ottawa</h3>
+                        <p>"Great atmosphere to get some work done while enjoying a cup or two of incredible coffee."</p>
+                    </article>
+                    <article>
+                        <img src="testimonial-3.jpeg" alt="Customer Susan enjoying a latte at the cafe">
+                        <h3>Susie F., Ottawa</h3>
+                        <p>"Best coffee in Ottawa and the service is top notch. Would highly recommend a visit."</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrapper">
+            <p>© My Coffee House 2026</p>
+        </div>
+    </footer>
+</body>
+</html>
